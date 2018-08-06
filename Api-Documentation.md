@@ -19,5 +19,5 @@ Also its possible by Lambda
 BuildersWandApi.addcanBuildHandler((player, location) -> player.isSprinting());
 ```
 
-The first parameter is the player which use the Wand.
+The first parameter is the player which use the Wand.   
 The second parameter is the Block where the particle will be displayed and the Wand will stack the Blocks.
